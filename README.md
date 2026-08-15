@@ -35,11 +35,13 @@ The `sparql` folder includes:
 
 ## Usage
 
-1. **Ontology Visualization**:
-   - The ontology was visualized using Graffoo and modeled in Protégé.
-   
-2. **Data Integration**:
-   - Data was extracted according to the MMDIO schema, converted into RDF triples, and tested in GraphDB.
+## Usage
+
+1. **Ontology Modeling and Visualization**:
+   - The ontology was modeled using Protégé version 5.6.9 and visualized using Graffoo version 3.25.1.
+
+2. **Data Integration and Validation**:
+   - Data were extracted according to the MMDIO schema, converted into RDF triples, and loaded and tested using GraphDB version 11.4.0.
 
 3. **Publication**:
    - The ontology was documented and published with LODE.

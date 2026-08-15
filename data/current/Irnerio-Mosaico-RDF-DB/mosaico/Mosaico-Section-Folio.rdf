@@ -1,0 +1,1150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:memo="https://w3id.org/irnerio/ontology/memo/"
+  xmlns:frbr="http://purl.org/vocab/frbr/core#"
+  xmlns:mmdio="https://w3id.org/irnerio-mosaico/ontology/mmdio/"
+  xmlns:doco="http://purl.org/spar/doco/"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page70ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page70ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page70vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page70vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page71ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page71ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page71va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page71va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page72va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page72va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page52vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page52vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page53ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page53ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page55va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page55va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page55vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page55vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page56vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page56vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page57rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page57rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page59rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page59rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page59vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page59vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page60ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page60ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page63va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page63va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page63vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page63vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page48ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page48ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page48rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page48rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page49va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page49va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page50ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page50ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page50va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page50va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page52rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page52rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page52va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page52va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page77ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page77ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page77rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page77rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <doco:Section rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page72va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page72va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page73va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page73va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page37va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page37va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page77va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page77va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page126v">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page126v.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page127r">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page127r.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page158v">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page158v.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page212rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page212rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page3r">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page3r.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </doco:Section>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page68ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page68ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page68va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page68va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page69rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page69rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page69vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page69vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page70ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page70ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page41rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page41rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page42vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page42vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page44ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page44ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page28ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page28ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page29rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page29rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page29vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page29vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page30ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page30ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page33rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page33rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page33va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page33va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page34ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page34ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page35rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page35rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page36vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page36vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page37va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page37va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page39vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page39vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page3va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page3va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page3vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page3vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page6vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page6vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page7va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page7va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page8va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page8va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page8vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page8vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page9ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page9ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page9rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page9rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page45rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page45rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page45va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page45va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page46ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page46ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page46va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page46va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page48ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page48ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <doco:Section rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page126v">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page126v.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page127r">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page127r.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page158v">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page158v.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page37va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page37va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page212rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page212rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page3r">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page3r.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page2ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page2ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page2vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page2vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page3ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page3ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page125ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page125ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page77va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page77va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </doco:Section>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page64rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page64rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page65ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page65ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page65rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page65rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page66va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page66va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page23rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page23rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page23vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page23vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page25va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page25va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page25vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page25vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page27ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page27ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page27vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page27vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Manuscript rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2">
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page10ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page10ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page12rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page12rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page12vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page12vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page17vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page17vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page18vb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page18vb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page19rb">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page19rb.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page19va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page19va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page20va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page20va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page22va">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page22va.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+    <mmdio:refersToManifestation>
+      <memo:Folio rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page23ra">
+        <frbr:part rdf:resource="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page23ra.jpg"/>
+      </memo:Folio>
+    </mmdio:refersToManifestation>
+  </memo:Manuscript>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page27ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_027r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_013r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page72va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_072r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_009r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page45va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_045r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page2ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_002r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page46ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_046r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_075r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page59vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_059r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page212rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_212r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page20va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_020r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page48ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_048r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page3r.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_003r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page33va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_033r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page9ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_009r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page125ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_125r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page126v.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_126r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page27vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_027r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page29vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_029r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page59rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_059r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page60ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_060r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page77va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_077r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page66va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_066r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page17vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_017r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page77va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_077r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_040r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page25va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_025r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_075r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page158v.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_158r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page46va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_046r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page48ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/69?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_048r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page70ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/73?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_070r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page2vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_002r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page19rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_019r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page158v.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_158r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_047r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page52va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/69?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_052r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page71va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/73?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_071r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page63va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_063r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page12vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_012r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_032r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page56vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_056r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_032r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page41rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_041r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page48rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/69?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_048r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page63vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_063r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page77ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_077r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page72va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/73?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_072r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_067r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page71ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/73?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_071r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page49va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/69?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_049r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_043r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page32vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_032r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_026r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page25vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_025r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page73va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_073r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_009r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_067r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page68ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/72?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_068r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page50va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/69?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_050r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page3ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_003r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_067r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page37va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_037r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page9rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_009r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page69vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/72?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_069r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page70ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/72?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_070r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page126v.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_126r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page8va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_008r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page212rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_212r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page6vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_006r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_076r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_074r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page45rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_045r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_043r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page23ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_023r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page37va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_037r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page42vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_042r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_031r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_031r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page18vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_018r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_013r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page29rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_029r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page53ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_053r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page52rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/69?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_052r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_076r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_004r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page75rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_075r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page77rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_077r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page19va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_019r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page7va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_007r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page64rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_064r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page23vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_023r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page31vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_031r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_004r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_026r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-11#page70vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/73?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_070r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page55vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_055r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page3r.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_003r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page68va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/72?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_068r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_074r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page4ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_004r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page13va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_013r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page22va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_022r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-10#page69rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/72?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_069r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page52vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_052r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page30ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_030r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page12rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_012r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_040r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page43vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_043r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page35rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_035r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page37va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_037r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_074r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_026r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page39vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_039r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page34ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_034r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page76va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_076r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/introduzione-e-descrizione#page127r.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/57?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_127r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_047r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page65rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_065r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-7#page50ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/69?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_050r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page28ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_028r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page3vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_003r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page33rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_033r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page65ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_065r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-6#page47vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/68?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_047r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-12#page74vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/74?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_074r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page9rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_009r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/contenuto-e-struttura-dell-opera#page127r.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/59?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_127r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page44ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_044r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page26vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_026r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page57rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_057r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-4#page36vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/66?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_036r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-9#page67rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/71?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_067r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-8#page55va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/70?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_055r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page3va.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_003r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-3#page23rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/65?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_023r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-5#page40rb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/67?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_040r.tif</dcterms:identifier>
+  </memo:Recto>
+  <memo:Verso rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-1#page8vb.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/63?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_008r.tif</dcterms:identifier>
+  </memo:Verso>
+  <memo:Recto rdf:about="https://w3id.org/irnerio-mosaico/ontology/mmdio/akn/it/documentCollection/olomuc/manuscript-collection/!main/liber-2#page10ra.jpg">
+    <dcterms:identifier>http://mosaico.cirsfid.unibo.it/book/view/64?page=manuscript-viewer&amp;lib=6&amp;image=/var/mosaico_images/Olomuc/CO40/big/CO040_010r.tif</dcterms:identifier>
+  </memo:Recto>
+</rdf:RDF>
