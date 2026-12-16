@@ -4,10 +4,13 @@ This repository contains all the resources related to the Medieval Manuscript Da
 
 ## Repository Structure
 
-- **data/**: Contains the MMDIO schema and RDF database.
-- **diagrams/**: Contains the ontology diagram.
-- **docs/**: Contains the HTML LODE published file.
-- **sparql/**: Contains the competency questions for each use case and general questions and queries.
+- **data/current/**: Contains the current MMDIO ontology, integrated RDF datasets, and Excel source files.
+- **data/previous-version/**: Contains previous versions of the MMDIO ontology and associated data resources.
+- **diagrams/**: Contains the graphical representations of the MMDIO ontology created using Graffoo.
+- **docs/current/**: Contains the current HTML ontology documentation published using LODE.
+- **docs/previous-version/**: Contains previous versions of the ontology documentation.
+- **source code/**: Contains Python scripts for metadata extraction, folio processing, data preparation, and RDF transformation.
+- **sparql/**: Contains SPARQL queries and competency questions for each use case, as well as general queries for knowledge graph exploration and validation.
 
 ## Description
 
